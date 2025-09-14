@@ -1,0 +1,68 @@
+@media (max-width: 750px) 
+{
+    body 
+    {
+        height: 100dvh;
+        width: 100dvw;
+        margin: 0;
+        padding: 0;
+    }
+
+    header 
+    {
+        height: 15%;
+        padding: 10px;
+    }
+
+    main 
+    {
+        height: 75%;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+    }
+
+    .calculadora,
+    .resultado 
+    {
+        width: 95%;
+        height: 50%;
+        margin: 10px 0;
+    }
+
+    form 
+    {
+        width: 100%;
+        height: auto;
+    }
+
+    .box-notas 
+    {
+        height: auto;
+        margin: 10px 0;
+        font-size: large;
+    }
+
+    form > .box-notas > input 
+    {
+        width: 80%;
+        font-size: xx-large;
+    }
+
+    .box-resultado > p 
+    {
+        font-size: x-large;
+        text-align: center;
+    }
+
+    footer 
+    {
+        height: 10%;
+        width: 100%;
+        position: relative;
+        padding: 10px;
+        text-align: center;
+    }
+}
